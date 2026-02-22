@@ -1,11 +1,12 @@
 return {
-  bg = "#171520",
-  bg_alt = "#262335",
-  bg_sidebar = "#241b2f",
+  bg = "#000000",
+  bg_alt = "#2a2139",
+  bg_sidebar = "#0b0b0f",
   bg_selection = "#614D85",
   fg = "#ffffff",
   comment = "#848bbd",
   border = "#495495",
+  gray = "#3a3a3a",
 
   pink = "#ff7edb",
   coral = "#f97e72",
