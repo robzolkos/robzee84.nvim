@@ -2,6 +2,9 @@
 
 A dark synthwave Neovim colorscheme inspired by SynthWave '84.
 
+<img width="2706" height="1580" alt="vim" src="https://github.com/user-attachments/assets/2ca95a8a-a258-4de1-86fb-11fea44d7994" />
+
+
 Part of the [RobZee84 Omarchy theme](https://github.com/robzolkos/omarchy-robzee84-theme).
 
 ## Installation
